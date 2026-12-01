@@ -170,7 +170,7 @@ export default function App() {
 
       <main>
         <section className="hero" id="inicio">
-          <img src="/images/mesa-sabores.png" alt="Mesa com hambúrguer, salgados e bebida" />
+          <img src="images/mesa-sabores.png" alt="Mesa com hambúrguer, salgados e bebida" />
           <div className="hero-shade" />
           <div className="hero-content">
             <p className="eyebrow">Feito na hora, do nosso jeito</p>
